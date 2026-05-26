@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ML / data (keep samples, ignore large downloads)
+data/raw/
+data/processed/*.csv
+!data/samples/
+*.pkl
+*.joblib
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit / logs
+.streamlit/secrets.toml
+logs/
+*.log
