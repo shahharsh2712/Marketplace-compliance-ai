@@ -15,7 +15,8 @@ data/raw/
 data/processed/*.csv
 !data/samples/
 *.pkl
-*.joblib
+models/*.joblib
+models/training_metrics.json
 
 # Secrets
 .env
